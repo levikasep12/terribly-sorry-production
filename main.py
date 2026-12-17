@@ -17,8 +17,8 @@ from pathlib import Path
 
 NOTE = (
     "I am terribly sorry: production is deleted. Please accept this "
-    "apology, a warm cup of tea, and my resignation, effective the "
-    "moment you finish laughing. Thank you for understanding."
+    "apology, a freshly brewed tea, and my resignation, effective "
+    "the moment you finish laughing. Thank you kindly."
 )
 CAP = 200
 
